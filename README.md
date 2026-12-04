@@ -8,7 +8,7 @@ Project done during the Winter 2022 session of the french equivalent of *CSI 212
 # DBSCAN written in 4 languages 
 *Java, Go , Prolog, Scheme*
 
-The code was commented in French. 
+> **The code was commented in French.**
 
 I particularly had fun doing the [Java part](https://github.com/Doodoal/DBSCAN-en-4-langages/tree/main/Java%20Part/Final%20version) (Object-Oriented) of the project :D
 
